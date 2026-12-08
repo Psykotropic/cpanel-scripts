@@ -70,9 +70,9 @@ Esse comportamento pode estar relacionado à corrupção ou manipulação do arq
 ### Caminhos analisados
 
 Caminho	Finalidade
-/var/cpanel/sessions/raw/	Arquivos de sessão
-/var/cpanel/sessions/preauth/	Sessões pré-autenticadas
-/usr/local/cpanel/logs/access_log	Logs de acesso do cPanel
+/var/cpanel/sessions/raw/	| Arquivos de sessão
+/var/cpanel/sessions/preauth/	| Sessões pré-autenticadas
+/usr/local/cpanel/logs/access_log | Logs de acesso do cPanel
 
 ### Como utilizar
 
