@@ -69,10 +69,11 @@ Esse comportamento pode estar relacionado à corrupção ou manipulação do arq
 
 ### Caminhos analisados
 
-Caminho	Finalidade
-/var/cpanel/sessions/raw/	| Arquivos de sessão
-/var/cpanel/sessions/preauth/	| Sessões pré-autenticadas
-/usr/local/cpanel/logs/access_log | Logs de acesso do cPanel
+Mensagem	Significado
+INFO	Informações sobre a execução do scanner.
+WARNING	Situação suspeita que exige análise manual.
+CRITICAL	Indicador considerado de alta prioridade.
+No indicators of compromise found	Nenhum indicador registrado pela lógica de classificação final.
 
 ### Como utilizar
 
@@ -105,11 +106,12 @@ sudo ./cpanel-script.sh
 
 O scanner apresenta mensagens de acordo com os indicadores encontrados:
 
-Mensagem	Significado
-INFO	Informações da execução
-WARNING	Situação suspeita que exige análise
-CRITICAL	Indicador considerado de alta prioridade
-No indicators of compromise found	Nenhum indicador registrado pela lógica de classificação final
+| Mensagem | Significado |
+|----------|-------------|
+| `INFO` | Informações sobre a execução do scanner. |
+| `WARNING` | Situação suspeita que exige análise manual. |
+| `CRITICAL` | Indicador considerado de alta prioridade. |
+| `No indicators of compromise found` | Nenhum indicador registrado pela lógica de classificação final. |
 
 Importante: a ausência de indicadores não garante que o servidor esteja livre de comprometimento. Da mesma forma, um alerta não comprova isoladamente uma invasão.
 
