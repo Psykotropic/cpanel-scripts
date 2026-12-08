@@ -5,12 +5,12 @@ Ferramenta em Bash para identificar possíveis indicadores de comprometimento (I
 O scanner analisa atributos de autenticação, tokens de segurança e possíveis inconsistências nos arquivos de sessão, buscando evidências que possam estar relacionadas à manipulação ou injeção de dados em sessões.
 
 ## Informações do projeto
-Nome: cPanel Session IOC Scanner
-Versão: [PREENCHER]
-Linguagem: Bash
-Plataforma: Linux
-Ambiente: cPanel/WHM
-Diretório analisado: /var/cpanel/sessions/
+- Nome: cPanel Session IOC Scanner
+- Versão: [PREENCHER]
+- Linguagem: Bash
+- Plataforma: Linux
+- Ambiente: cPanel/WHM
+- Diretório analisado: /var/cpanel/sessions/
 
 ## Objetivo
 
