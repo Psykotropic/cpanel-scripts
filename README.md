@@ -80,25 +80,25 @@ Clone o repositório:
 
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/Psykotropic/cpanel-scripts
 ```
 
 Entre no diretório:
 
 ```bash
-cd NOME_DO_REPOSITORIO
+cd cpanel-scripts
 ```
 
 Conceda permissão de execução:
 
 ```bash
-chmod +x scanner.sh
+chmod +x cpanel-script.sh
 ```
 
 Execute o scanner com as permissões necessárias para acessar os arquivos:
 
 ```bash
-sudo ./scanner.sh
+sudo ./cpanel-script.sh
 ```
 
 ### Interpretação dos resultados
@@ -145,5 +145,4 @@ Licença
 [DEFINIR LICENÇA DO PROJETO]
 
 Autor
-
-[INFORMAR AUTOR OU ORGANIZAÇÃO]
+Psykotropic
